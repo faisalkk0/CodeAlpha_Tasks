@@ -80,7 +80,7 @@ function Home() {
 
   return (
     <div className={`min-h-full bg-gradient-to-br transition-colors duration-500 ${gradient}`}>
-      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+      <div className="mx-auto  max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -117,7 +117,7 @@ function Home() {
             }}
           />
         ) : (
-          <div className="mx-auto max-w-3xl">
+          <div className="mx-auto  max-w-3xl">
             <QuoteCard
               quote={currentQuote}
               loading={loading}

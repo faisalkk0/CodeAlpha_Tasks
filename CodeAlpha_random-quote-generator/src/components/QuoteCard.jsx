@@ -100,7 +100,8 @@ function QuoteCard({ quote, loading, onNewQuote }) {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => openShare(share.twitter)}
-            aria-label="Share on Twitter"
+            aria-label="Twitter"
+            title="Twitter"
             className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-sky-500 hover:bg-sky-50 dark:bg-slate-800 dark:hover:bg-slate-700"
           >
             <FaTwitter size={14} />
@@ -111,7 +112,8 @@ function QuoteCard({ quote, loading, onNewQuote }) {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => openShare(share.facebook)}
-            aria-label="Share on Facebook"
+            aria-label="Facebook"
+            title="Facebook"
             className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-blue-600 hover:bg-blue-50 dark:bg-slate-800 dark:hover:bg-slate-700"
           >
             <FaFacebookF size={14} />
@@ -122,7 +124,8 @@ function QuoteCard({ quote, loading, onNewQuote }) {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={() => openShare(share.whatsapp)}
-            aria-label="Share on WhatsApp"
+            aria-label="Chat on WhatsApp"
+            title="WhatsApp: 03417267051"
             className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-emerald-500 hover:bg-emerald-50 dark:bg-slate-800 dark:hover:bg-slate-700"
           >
             <FaWhatsapp size={16} />

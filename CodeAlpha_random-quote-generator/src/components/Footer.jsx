@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 import { FiGithub, FiHeart } from 'react-icons/fi'
+import { FaWhatsapp } from 'react-icons/fa'
+import { PERSONAL_LINKS } from '../utils/helpers'
 
 function Footer() {
   return (
@@ -21,10 +23,30 @@ function Footer() {
           <Link to="/settings" className="hover:text-primary">Settings</Link>
         </div>
 
-        <p className="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
-          Made with <FiHeart className="text-rose-500" /> for curious minds
-          <FiGithub className="ml-1 opacity-0" aria-hidden />
-        </p>
+        <div className="flex items-center gap-3 text-sm text-slate-500 dark:text-slate-400">
+          <span className="flex items-center gap-1.5">
+            Made with <FiHeart className="text-rose-500" /> by Faisal
+          </span>
+          <a
+            href={PERSONAL_LINKS.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            title="03417267051"
+            className="rounded-lg p-1.5 text-emerald-500 transition hover:bg-emerald-50 dark:hover:bg-slate-800"
+          >
+            <FaWhatsapp size={16} />
+          </a>
+          <a
+            href={PERSONAL_LINKS.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            className="rounded-lg p-1.5 transition hover:bg-slate-100 hover:text-slate-800 dark:hover:bg-slate-800 dark:hover:text-white"
+          >
+            <FiGithub size={16} />
+          </a>
+        </div>
       </div>
     </footer>
   )

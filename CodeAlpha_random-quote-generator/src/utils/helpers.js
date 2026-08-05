@@ -88,14 +88,28 @@ export async function fetchRandomQuoteFromApi(category) {
   }
 }
 
+/** Personal contact / profile links */
+export const PERSONAL_LINKS = {
+  whatsapp: 'https://wa.me/923417267051',
+  github: 'https://github.com/faisalkk0',
+  // Paste your profile URLs here when you have them:
+  twitter: '',
+  facebook: '',
+}
+
 export function getShareUrls(quote) {
   const text = encodeURIComponent(`"${quote.quote}" — ${quote.author}`)
   const url = encodeURIComponent(typeof window !== 'undefined' ? window.location.href : '')
 
   return {
-    twitter: `https://twitter.com/intent/tweet?text=${text}`,
-    facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}&quote=${text}`,
-    whatsapp: `https://wa.me/?text=${text}%20${url}`,
+    // Use personal profiles when set; otherwise fall back to quote share
+    twitter:
+      PERSONAL_LINKS.twitter ||
+      `https://twitter.com/intent/tweet?text=${text}`,
+    facebook:
+      PERSONAL_LINKS.facebook ||
+      `https://www.facebook.com/sharer/sharer.php?u=${url}&quote=${text}`,
+    whatsapp: PERSONAL_LINKS.whatsapp,
     link: typeof window !== 'undefined' ? window.location.href : '',
   }
 }
